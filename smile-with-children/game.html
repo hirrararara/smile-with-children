@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="main-content">
+<div class="header">
+  <img src="header.png" class="header-img">
+</div>
+  <h2>🎮 Arena Game</h2>
+  <p id="welcomeText"></p>
+
+  <h3>Score: <span id="score">0</span></h3>
+  <h3>Timer: <span id="timer">60</span></h3>
+
+  <!-- TRUE FALSE -->
+  <div class="game-box">
+    <h3>True / False</h3>
+    <p id="tf-question"></p>
+    <button class="pixel-btn" onclick="answerTF(true)">True</button>
+    <button class="pixel-btn" onclick="answerTF(false)">False</button>
+    <p id="tf-result"></p>
+  </div>
+
+  <!-- MATCHING -->
+  <div class="game-box">
+    <h3>Matching</h3>
+    <p>Pilih kategori:</p>
+    <button class="pixel-btn" onclick="match('Rukun')">Rukun</button>
+    <button class="pixel-btn" onclick="match('Syarat')">Syarat</button>
+    <button class="pixel-btn" onclick="match('Sunnah')">Sunnah</button>
+    <p id="match-result"></p>
+  </div>
+
+  <!-- MEMORY -->
+  <div class="game-box">
+    <h3>Memory</h3>
+    <div id="memory-board"></div>
+  </div>
+
+  <br>
+  <a href="home.html">
+    <button class="pixel-btn">🏠 Kembali</button>
+  </a>
+  <button class="pixel-btn" onclick="checkScore()">Submit</button>
+
+<h3 id="score"></h3>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- SCRIPT KAMU -->
+  <script src="script.js"></script>
+
+</body>
+</html>
